@@ -1525,7 +1525,7 @@ So, you're probably on your own.</Data>
           <Data ss:Type="String">Renders canidates ineligible for assignment to Talos I.</Data>
         </Cell>
         <Cell>
-          <Data ss:Type="String">Renders canidates ineligible for assignment to Talos I.</Data>
+          <Data ss:Type="String">Renders candidates ineligible for assignment to Talos I.</Data>
         </Cell>
       </Row>
       <Row>
