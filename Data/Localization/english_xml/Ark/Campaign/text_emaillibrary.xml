@@ -493,6 +493,13 @@
     <Cell><Data ss:Type="String">LOCKED</Data></Cell>
     <Cell><Data ss:Type="String"></Data></Cell>
    </Row>
+   <Row ss:AutoFitHeight="0">
+    <Cell><Data ss:Type="String">loc_15373294129887561624</Data></Cell>
+    <Cell><Data ss:Type="String">Hey, this is Gus down in Cargo Bay,&lt;br&gt;I found something curious in an outbound container on my shift. I think it's a fabricator plan for an autonomous turret. It was stashed with a bunch of old capacitor cells slated for delivery to the Pytheas facility.&lt;br&gt;&lt;br&gt;It might have been an accident, but I don't know. One of the officers put it in a safe in the Life Support Security Station. If you want it back, talk to them.&lt;br&gt;&lt;br&gt;-Gus</Data></Cell>
+    <Cell><Data ss:Type="String">Hey, this is Gus down in Cargo Bay,&lt;br&gt;I found something curious in an outbound container on my shift. I think it's a fabricator plan for an autonomous turret. It was stashed with a bunch of old capacitor cells slated for delivery to the Pytheas facility.&lt;br&gt;&lt;br&gt;It might have been an accident, but I don't know. One of the officers put it in a safe in the Cargo Bay Security Station. If you want it back, talk to them.&lt;br&gt;&lt;br&gt;-Gus</Data></Cell>
+    <Cell><Data ss:Type="String">LOCKED</Data></Cell>
+    <Cell><Data ss:Type="String"></Data></Cell>
+   </Row>
   </Table>
  </Worksheet>
 </Workbook>
