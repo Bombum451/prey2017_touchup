@@ -148,6 +148,38 @@
 				</Nodes>
 			</FlowGraph>
 		</Entity>
+		
+		<Entity Name="Luxury.Kettle6" EntityGuid="4CB8232E53DAE84A" ch:action="delete"/>
+		<Entity Name="Luxury.Kettle5" EntityGuid="428A21AA152F8757" ch:action="delete"/>
+		<Entity Name="Luxury.Kettle7" EntityGuid="4442E9510DC0BF85" ch:action="delete"/>
+		<Entity Name="Luxury.Kettle3" EntityGuid="43BA2F8DDCA7BEAA" ch:action="delete"/>
+		<Entity Name="Luxury.Kettle2" EntityGuid="4A3FAAD6E2302BC7" ch:action="delete"/>
+		<Entity Name="Office.Desk_Plant2" EntityGuid="4ACF5F00EF877EDB" ch:action="delete"/>
+		
+		<Entity Name="Luxury.Kettle6.TU_Replacement" Archetype="ArkPhysicsProps.Luxury.Kettle" Pos="950.4455,1328.1736,114.86069" Rotate="0.30901703,0,0,0.95105648" EntityClass="RigidBodyEx" EntityGuid="BA8FEB241F0B2EB1" ViewDistRatio="50" CastShadowViewDistRatio="0" CastShadowMinSpec="1" CastSunShadowMinSpec="8" ShadowCasterType="2" NoDecals="1" HiddenInNodes="1" Layer="Blue_Room_Prop">
+			<Properties2 bUsedAsDynamicObstacle="1" />
+		</Entity>
+		
+		<Entity Name="Luxury.Kettle5.TU_Replacement" Archetype="ArkPhysicsProps.Luxury.Kettle" Pos="953.79218,1320.1566,98.932747" Rotate="0.97437012,0,0,0.22495094" EntityClass="RigidBodyEx" EntityGuid="DE6D81181D223AF6" ViewDistRatio="50" CastShadowViewDistRatio="0" CastShadowMinSpec="1" CastSunShadowMinSpec="8" ShadowCasterType="2" NoDecals="1" HiddenInNodes="1" Layer="Mechanic_Tooling_Props">
+			<Properties2 bUsedAsDynamicObstacle="1" />
+		</Entity>
+		
+		<Entity Name="Luxury.Kettle7.TU_Replacement" Archetype="ArkPhysicsProps.Luxury.Kettle" Pos="960.07501,1326.775,114.625" Rotate="0.90630782,0,0,-0.42261824" EntityClass="RigidBodyEx" EntityGuid="5F15B508240C0858" ViewDistRatio="50" CastShadowViewDistRatio="0" CastShadowMinSpec="1" CastSunShadowMinSpec="8" ShadowCasterType="2" NoDecals="1" HiddenInNodes="1" Layer="Blue_Room_Prop">
+			<Properties2 bUsedAsDynamicObstacle="1" />
+		</Entity>
+		
+		<Entity Name="Luxury.Kettle3.TU_Replacement" Archetype="ArkPhysicsProps.Luxury.Kettle" Pos="940.94519,1318.5177,99.289635" Rotate="0.9726581,8.2275161e-05,0.00012463468,-0.23224175" EntityClass="RigidBodyEx" EntityGuid="F29C449898855642" ViewDistRatio="50" CastShadowViewDistRatio="0" CastShadowMinSpec="1" CastSunShadowMinSpec="8" ShadowCasterType="2" NoDecals="1" HiddenInNodes="1" Layer="Mechanic_Tooling_Props">
+			<Properties2 bUsedAsDynamicObstacle="1" />
+		</Entity>
+		
+		<Entity Name="Luxury.Kettle2.TU_Replacement" Archetype="ArkPhysicsProps.Luxury.Kettle" Pos="957.1095,1309.7689,103.15824" Rotate="0.96089613,-0.0017884211,0.00038236057,-0.27690309" EntityClass="RigidBodyEx" EntityGuid="526490990F2A992D" ViewDistRatio="50" CastShadowViewDistRatio="0" CastShadowMinSpec="1" CastSunShadowMinSpec="8" ShadowCasterType="2" NoDecals="1" HiddenInNodes="1" Layer="Mechanic_Pit_Props">
+			<Properties2 bUsedAsDynamicObstacle="1" />
+		</Entity>
+		
+		<Entity Name="Office.Desk_Plant2.TU_Replacement" Archetype="ArkPhysicsProps.Luxury.Kettle" Pos="937.95001,1336.02,114.57" Rotate="0.53729957,0,0,0.84339148" EntityClass="RigidBodyEx" EntityGuid="C9E304E0F88B997F" ViewDistRatio="50" CastShadowViewDistRatio="0" CastShadowMinSpec="1" CastSunShadowMinSpec="8" ShadowCasterType="2" NoDecals="1" Layer="Lobby_Entrance_Prop" HiddenInNodes="1">
+			<Properties2 bUsedAsDynamicObstacle="1" />
+		</Entity>
+
   
   </Objects>
 </Mission>
