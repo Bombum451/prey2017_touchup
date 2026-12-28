@@ -135,6 +135,19 @@
 				</Edges>
 			</FlowGraph>
 		</Entity>
+		
+		<Entity Name="FlowgraphEntity11" EntityGuid="4D893F5653E7BBA4">
+			<FlowGraph>
+				<Nodes>
+					<Node Id="14861" Class="Ark:Roster:SetLocation" pos="1230,1220,0">
+						<Inputs character_Character="4349723564911797398" location_Location="844024417289722427" />
+					</Node>
+					<Node Id="14862" Class="Ark:Roster:SetLocation" pos="1240,1370,0">
+						<Inputs character_Character="12889009724999009859" location_Location="844024417289722427" />
+					</Node>
+				</Nodes>
+			</FlowGraph>
+		</Entity>
   
   </Objects>
 </Mission>
