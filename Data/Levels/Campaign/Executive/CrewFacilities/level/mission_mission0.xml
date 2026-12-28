@@ -530,6 +530,13 @@
 				</Edges>
 			</FlowGraph>
 		</Entity>
+		
+		<Entity Name="NeoDeco.NeoDeco Bathroom Sink16" EntityGuid="407B77D7D2682678" ch:action="delete"/>
+		
+		<Entity Name="NeoDeco.NeoDeco Bathroom Sink16.TU_Replacement" Archetype="ArkInteractiveProps.NeoDeco.NeoDeco Bathroom Sink" Pos="1304.1687,912.44537,241.3" Rotate="1,0,0,-8.7422777e-08" EntityClass="ArkInteractiveObject" EntityGuid="5D6BBCB763C95450" CastShadowViewDistRatio="0" CastShadowMinSpec="1" CastSunShadowMinSpec="8" ShadowCasterType="2" Layer="CrewFacilities_Geo_Penthouse">
+			<Properties2 bPreviewVfx="0" bStartsActive="0" bStartsDisabled="0" bVerbose="0" />
+			<RenderProxy />
+		</Entity>
   
  </Objects>
 </Mission>
