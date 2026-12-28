@@ -7,6 +7,10 @@
   <Properties textDisplayName="@loc_844024417325847678"/>
  </EntityPrototype>
  
+ <EntityPrototype Name="Buttons.Button_VoiceBox.TU_Shuttle" Id="{19D7959E-BED7-4BE6-B73F-7CFFD9A5AB4E}" ArchetypeId="16859965654406724000" ch:basedOn="Name=Buttons.Button_VoiceBox">
+  <Properties textDisplayName="@tu_shuttledoor" textDisplayName="@open_door"/>
+ </EntityPrototype>
+ 
  <EntityPrototype Name="Recycler.TU.Breakable" Id="{3963FFC5-508E-400F-AC6D-F8A5D13421C7}" ArchetypeId="2046576583912256828" ch:basedOn="Name=Recycler.Recycler_Default" ch:applyIf="{{ Gameplay.BreakableFabRecs }}">
   <Properties>
    <Repair sRepairAttachment=""/>

@@ -179,6 +179,8 @@
 		<Entity Name="Office.Desk_Plant2.TU_Replacement" Archetype="ArkPhysicsProps.Luxury.Kettle" Pos="937.95001,1336.02,114.57" Rotate="0.53729957,0,0,0.84339148" EntityClass="RigidBodyEx" EntityGuid="C9E304E0F88B997F" ViewDistRatio="50" CastShadowViewDistRatio="0" CastShadowMinSpec="1" CastSunShadowMinSpec="8" ShadowCasterType="2" NoDecals="1" Layer="Lobby_Entrance_Prop" HiddenInNodes="1">
 			<Properties2 bUsedAsDynamicObstacle="1" />
 		</Entity>
+		
+		<Entity Name="Buttons.Button_VoiceBox1" Archetype="ArkGameplayObjects.Buttons.Button_VoiceBox.TU_Shuttle" EntityGuid="4CE91E9B29392670"/>
 
   
   </Objects>
