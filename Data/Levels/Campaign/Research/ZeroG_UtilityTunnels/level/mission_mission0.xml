@@ -195,6 +195,9 @@
 				</Edges>
 			</FlowGraph>
 		</Entity>
+		
+		<Entity Name="SurfaceHazards.ChemicalSpill2" Pos="112.04197,414.17731,799.899" EntityGuid="40CDCFB4F09A74EA"/>
+
   
 </Objects>
 </Mission>
