@@ -1,0 +1,56 @@
+<ResponseRules>
+ <ResponseSet id="13680621263392583445">
+  <Response id="13680621263392583446" delay="1"/>
+ </ResponseSet>
+ <ResponseSet id="13680621263392583456">
+  <Response id="13680621263392583457" delay="1"/>
+ </ResponseSet>
+ <ResponseSet id="13680621263392583463">
+  <Response id="13680621263392583464" delay="1"/>
+ </ResponseSet>
+ <ResponseSet id="13680621263392583469">
+  <Response id="13680621263392583470" delay="1"/>
+ </ResponseSet>
+ <ResponseSet id="13680621263392583473">
+  <Response id="13680621263392583474" delay="1"/>
+ </ResponseSet>
+ <ResponseSet id="13680621263392583564">
+  <Response id="13680621263392583565" delay="1"/>
+ </ResponseSet>
+ <ResponseSet id="13680621263392583685">
+  <Response id="13680621263392583686" delay="1"/>
+ </ResponseSet>
+ <ResponseSet id="13680621263392583696">
+  <Response id="13680621263392583697" delay="1"/>
+ </ResponseSet>
+ <ResponseSet id="13680621263392583716">
+  <Response id="13680621263392583717" delay="1"/>
+ </ResponseSet>
+ <ResponseSet id="13680621263392583730">
+  <Response id="13680621263392583731" delay="1"/>
+ </ResponseSet>
+ <ResponseSet id="13680621263392583744">
+  <Response id="13680621263392583745" delay="1"/>
+ </ResponseSet>
+ <ResponseSet id="13680621263392584135">
+  <Response id="13680621263392584136" delay="1"/>
+ </ResponseSet>
+ <ResponseSet id="13680621263392584168">
+  <Response id="13680621263392584169" delay="1"/>
+ </ResponseSet>
+ <ResponseSet id="13680621263392584178">
+  <Response id="13680621263392584179" delay="1"/>
+ </ResponseSet>
+ <ResponseSet id="13680621263392584190">
+  <Response id="13680621263392584191" delay="1"/>
+ </ResponseSet>
+ <ResponseSet id="13680621263392584197">
+  <Response id="13680621263392584198" delay="1"/>
+ </ResponseSet>
+ <ResponseSet id="13680621263392584204">
+  <Response id="13680621263392584205" delay="1"/>
+ </ResponseSet>
+ <ResponseSet id="13680621263392585138">
+  <Response id="13680621263392585139" delay="1"/>
+ </ResponseSet>
+</ResponseRules>
